@@ -33,8 +33,8 @@
    "size": 1626
   },
   "neosettings.mpy": {
-   "sha256": "ac2627a51d3fb328061de9e030a06dd59ab145e14e947d2dd269e3afbbbd18cf",
-   "size": 2150
+   "sha256": "73d0c0622a7a0a9f0774bbc2cf4d03f4fded4826f21ea80948b6c1e69349fcd6",
+   "size": 1933
   },
   "neostatus.mpy": {
    "sha256": "921df9461220d1c3eb651557d8f04d897b4e3d8e3b4ea563e54e0fd8e23fcd70",
@@ -49,8 +49,8 @@
    "size": 2095
   },
   "neowifi_setup.mpy": {
-   "sha256": "36697fce72cff449d0eba22a1628ecae4d926ace6cca09ad67db2631c4933975",
-   "size": 1246
+   "sha256": "65592a0940c0c655cebb43dafe3e9fafe5d3dc0a60276de63bb8b30e2b1b1b22",
+   "size": 1215
   },
   "tools.mpy": {
    "sha256": "fe22a1a3c8bf0a57b1d42f975faae1be47c11763f4cdbf1dde18131e64e24131",
@@ -61,6 +61,6 @@
    "size": 467
   }
  },
- "notes": "- Added brightness evaluation tool for Pico and ESP32-S3 mini.",
- "version": "0.2.0"
+ "notes": "- Removed legacy Wi-Fi migration code.",
+ "version": "0.3.0"
 }
