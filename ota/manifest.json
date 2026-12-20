@@ -1,0 +1,66 @@
+{
+ "files": {
+  "main_neo.mpy": {
+   "sha256": "3669c1ad5e4039f32c17f30a4761c4a7b7e6d877f103217bb99c1fd7f1799952",
+   "size": 2298
+  },
+  "neoanim.mpy": {
+   "sha256": "6f11d0b13f2c0442b01f175cf140ec5a768ffb957a9ac9dbc050d11b22104e7a",
+   "size": 3167
+  },
+  "neoclock.mpy": {
+   "sha256": "ec6ae823c989bf1652aa6afc6bc44c5522d7a3a5c18d80322767cf1aff2e3388",
+   "size": 4043
+  },
+  "neoconfig_portal.mpy": {
+   "sha256": "b3de549a2d66fec08795df306ccf6fd378bc197533d4fdca2a25dbf921e5e1e2",
+   "size": 11034
+  },
+  "neofont.mpy": {
+   "sha256": "ba638eec4d7b31d57fd6f990fbda1a58303e73e3024cb9670462347154b3a098",
+   "size": 2913
+  },
+  "neolayer.mpy": {
+   "sha256": "f912cef6abdfa4bdf19f7b4d6fdba2947beb1953a4d980566d16215ad64a227f",
+   "size": 1823
+  },
+  "neomatrix.mpy": {
+   "sha256": "695f25ed340fdf7d1aaacdee93d30bdd7e038b21615c8acdfc6e76f70548655a",
+   "size": 2316
+  },
+  "neoportal_net.mpy": {
+   "sha256": "3aac81fe7ca8fabe0918d441ab16cf55a3a4e51904b8a24aaa2baeb6d0296c80",
+   "size": 1626
+  },
+  "neosettings.mpy": {
+   "sha256": "ac2627a51d3fb328061de9e030a06dd59ab145e14e947d2dd269e3afbbbd18cf",
+   "size": 2150
+  },
+  "neostatus.mpy": {
+   "sha256": "921df9461220d1c3eb651557d8f04d897b4e3d8e3b4ea563e54e0fd8e23fcd70",
+   "size": 1727
+  },
+  "neotools.mpy": {
+   "sha256": "6b6a1393657dd458cfba7edf8ec4b822d3af82aa7cea431f56ca68c26abe61ec",
+   "size": 1488
+  },
+  "neotransitions.mpy": {
+   "sha256": "13ad324e1c06bd40e8ec71ddd832a64dc6291a2f78c9c5ea6cb26e543dee54ef",
+   "size": 2095
+  },
+  "neowifi_setup.mpy": {
+   "sha256": "36697fce72cff449d0eba22a1628ecae4d926ace6cca09ad67db2631c4933975",
+   "size": 1246
+  },
+  "tools.mpy": {
+   "sha256": "fe22a1a3c8bf0a57b1d42f975faae1be47c11763f4cdbf1dde18131e64e24131",
+   "size": 1686
+  },
+  "xrandom.mpy": {
+   "sha256": "787a4cfd61cec46f803fb5dbb85af09f717e0c5ae7a5be960d60254601c4b71b",
+   "size": 467
+  }
+ },
+ "notes": "- Added brightness evaluation tool for Pico and ESP32-S3 mini.",
+ "version": "0.2.0"
+}
