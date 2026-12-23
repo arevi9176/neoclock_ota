@@ -1,7 +1,7 @@
 {
  "files": {
   "main_neo.mpy": {
-   "sha256": "3669c1ad5e4039f32c17f30a4761c4a7b7e6d877f103217bb99c1fd7f1799952",
+   "sha256": "b05433bb91cfa5135d7f88b5dd83c97704c583de9162cd73e5c1ae5b7f16394f",
    "size": 2298
   },
   "neoanim.mpy": {
@@ -61,6 +61,6 @@
    "size": 463
   }
  },
- "notes": "- Update max LED range and default brightness",
- "version": "0.4.0"
+ "notes": "- OTA test",
+ "version": "0.4.1"
 }
