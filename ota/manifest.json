@@ -49,8 +49,8 @@
    "size": 2091
   },
   "neowifi_setup.mpy": {
-   "sha256": "65592a0940c0c655cebb43dafe3e9fafe5d3dc0a60276de63bb8b30e2b1b1b22",
-   "size": 1215
+   "sha256": "d80dc1a3d641286186a03fc167f6b35031b99cf4a61d522c8b573db73e14fbca",
+   "size": 1317
   },
   "tools.mpy": {
    "sha256": "c108e0b5fd396d7752fbec7af56c2176a1d6728b11eac469c913b54b18af5e55",
@@ -61,6 +61,6 @@
    "size": 463
   }
  },
- "notes": "- OTA test",
- "version": "0.4.1"
+ "notes": "- Switch off the WLCs before OTA",
+ "version": "0.5.0"
 }
