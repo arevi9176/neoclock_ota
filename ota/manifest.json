@@ -9,8 +9,8 @@
    "size": 3163
   },
   "neoclock.mpy": {
-   "sha256": "03c17e0926be26b99bdc6a00ead73dfac7932e83f0a7e946de9ad1143672d4e0",
-   "size": 4039
+   "sha256": "263e254607adb084fcbae57aa535c440dc362e33c3604e7a70622192e7e19512",
+   "size": 3976
   },
   "neoconfig_portal.mpy": {
    "sha256": "b67546e2b4794eb4ad201f65e5cd143eaeaf2ddc62ceca09f882c1dcaec9de0c",
@@ -45,8 +45,8 @@
    "size": 1484
   },
   "neotransitions.mpy": {
-   "sha256": "449cef53530eeb6c7e49e0cbaf2054f77ef5391b3812e36c80499371c7be01c7",
-   "size": 2091
+   "sha256": "ec73e7c3f68aa01fe8938fd1f11f114fc97b8fbb6bd027ab95913615990c3316",
+   "size": 2092
   },
   "neowifi_setup.mpy": {
    "sha256": "d80dc1a3d641286186a03fc167f6b35031b99cf4a61d522c8b573db73e14fbca",
@@ -61,6 +61,6 @@
    "size": 463
   }
  },
- "notes": "- OTA test",
- "version": "0.5.1"
+ "notes": "- splash screen adjustment",
+ "version": "0.6.0"
 }
