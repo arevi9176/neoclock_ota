@@ -5,60 +5,60 @@
    "size": 2298
   },
   "neoanim.mpy": {
-   "sha256": "6f11d0b13f2c0442b01f175cf140ec5a768ffb957a9ac9dbc050d11b22104e7a",
-   "size": 3167
+   "sha256": "1bc16745b5b9d84bb15084506debe968d2d3b020d8b9e6a74e1d259c660b6d68",
+   "size": 3163
   },
   "neoclock.mpy": {
-   "sha256": "ec6ae823c989bf1652aa6afc6bc44c5522d7a3a5c18d80322767cf1aff2e3388",
-   "size": 4043
+   "sha256": "03c17e0926be26b99bdc6a00ead73dfac7932e83f0a7e946de9ad1143672d4e0",
+   "size": 4039
   },
   "neoconfig_portal.mpy": {
-   "sha256": "b3de549a2d66fec08795df306ccf6fd378bc197533d4fdca2a25dbf921e5e1e2",
-   "size": 11034
+   "sha256": "b67546e2b4794eb4ad201f65e5cd143eaeaf2ddc62ceca09f882c1dcaec9de0c",
+   "size": 11079
   },
   "neofont.mpy": {
-   "sha256": "ba638eec4d7b31d57fd6f990fbda1a58303e73e3024cb9670462347154b3a098",
-   "size": 2913
+   "sha256": "79f47ec8a2241822d42787ed1dde71237a06370c360fa3ebca2b8af49b9f3860",
+   "size": 2909
   },
   "neolayer.mpy": {
-   "sha256": "f912cef6abdfa4bdf19f7b4d6fdba2947beb1953a4d980566d16215ad64a227f",
-   "size": 1823
+   "sha256": "f0ffb98f66c457b90f43286fef888a248f001288b2ed5cd57ead7eb88cd88875",
+   "size": 1819
   },
   "neomatrix.mpy": {
-   "sha256": "695f25ed340fdf7d1aaacdee93d30bdd7e038b21615c8acdfc6e76f70548655a",
-   "size": 2316
+   "sha256": "978caaa0853e8315f845c905acb35431b17412254661706b61917c33bf0ef916",
+   "size": 2312
   },
   "neoportal_net.mpy": {
-   "sha256": "3aac81fe7ca8fabe0918d441ab16cf55a3a4e51904b8a24aaa2baeb6d0296c80",
-   "size": 1626
+   "sha256": "bfdfd7970d7da4656288ab6354f5dff6f6750c33ebef4c2b00e4d70a0c74fd01",
+   "size": 1811
   },
   "neosettings.mpy": {
-   "sha256": "73d0c0622a7a0a9f0774bbc2cf4d03f4fded4826f21ea80948b6c1e69349fcd6",
-   "size": 1933
+   "sha256": "a81b7f4595457f0a6e398f523f0b8c3303d3cb36f3f74134b293b84168daae0e",
+   "size": 1931
   },
   "neostatus.mpy": {
-   "sha256": "921df9461220d1c3eb651557d8f04d897b4e3d8e3b4ea563e54e0fd8e23fcd70",
-   "size": 1727
+   "sha256": "bdfabe5a7f6606a7535fde23574a738365ade68485e6b305efa9a6a6bbf3e5df",
+   "size": 1723
   },
   "neotools.mpy": {
-   "sha256": "6b6a1393657dd458cfba7edf8ec4b822d3af82aa7cea431f56ca68c26abe61ec",
-   "size": 1488
+   "sha256": "7bb7f0c555a8b38f5bcaae07a15b9b8012de8f41077749f62f8d064981c61b0e",
+   "size": 1484
   },
   "neotransitions.mpy": {
-   "sha256": "13ad324e1c06bd40e8ec71ddd832a64dc6291a2f78c9c5ea6cb26e543dee54ef",
-   "size": 2095
+   "sha256": "449cef53530eeb6c7e49e0cbaf2054f77ef5391b3812e36c80499371c7be01c7",
+   "size": 2091
   },
   "neowifi_setup.mpy": {
    "sha256": "65592a0940c0c655cebb43dafe3e9fafe5d3dc0a60276de63bb8b30e2b1b1b22",
    "size": 1215
   },
   "tools.mpy": {
-   "sha256": "fe22a1a3c8bf0a57b1d42f975faae1be47c11763f4cdbf1dde18131e64e24131",
-   "size": 1686
+   "sha256": "c108e0b5fd396d7752fbec7af56c2176a1d6728b11eac469c913b54b18af5e55",
+   "size": 2128
   },
   "xrandom.mpy": {
-   "sha256": "787a4cfd61cec46f803fb5dbb85af09f717e0c5ae7a5be960d60254601c4b71b",
-   "size": 467
+   "sha256": "3512994f9a059a221f154743b24f252d2a5a99b51f5f121f99b100f5976b30bb",
+   "size": 463
   }
  },
  "notes": "- Removed legacy Wi-Fi migration code.",
