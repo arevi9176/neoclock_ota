@@ -1,7 +1,7 @@
 {
  "files": {
   "main_neo.mpy": {
-   "sha256": "b05433bb91cfa5135d7f88b5dd83c97704c583de9162cd73e5c1ae5b7f16394f",
+   "sha256": "6d3c92514032408a52e1ddcb8d8010d3536af50063437fe1c49818ce6aabf545",
    "size": 2298
   },
   "neoanim.mpy": {
@@ -61,6 +61,6 @@
    "size": 463
   }
  },
- "notes": "- Switch off the WLCs before OTA",
- "version": "0.5.0"
+ "notes": "- OTA test",
+ "version": "0.5.1"
 }
