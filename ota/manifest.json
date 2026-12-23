@@ -61,6 +61,6 @@
    "size": 463
   }
  },
- "notes": "- Removed legacy Wi-Fi migration code.",
- "version": "0.3.0"
+ "notes": "- Update max LED range and default brightness",
+ "version": "0.4.0"
 }
