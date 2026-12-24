@@ -8,13 +8,17 @@
    "sha256": "1bc16745b5b9d84bb15084506debe968d2d3b020d8b9e6a74e1d259c660b6d68",
    "size": 3163
   },
+  "neoblackhole.mpy": {
+   "sha256": "660584c68645593005c9a8ae76347388951bf9e434473f99abe40eabd574da8b",
+   "size": 4202
+  },
   "neoclock.mpy": {
-   "sha256": "2ec3b0d9064982cf39ad59ab6132c74a6dd304bdb194e1a41177d3e631c5863b",
-   "size": 4051
+   "sha256": "3781afd8ce7286f9e274c6ab729720d9866e316d314991f9b04aee95a7bcf7e6",
+   "size": 3903
   },
   "neoconfig_portal.mpy": {
-   "sha256": "b67546e2b4794eb4ad201f65e5cd143eaeaf2ddc62ceca09f882c1dcaec9de0c",
-   "size": 11079
+   "sha256": "851c300635a6f5692f6e4087252644768315b7cf7f341e0f1fa4a6a06a7e9b09",
+   "size": 11195
   },
   "neofont.mpy": {
    "sha256": "79f47ec8a2241822d42787ed1dde71237a06370c360fa3ebca2b8af49b9f3860",
@@ -33,12 +37,8 @@
    "size": 1811
   },
   "neosettings.mpy": {
-   "sha256": "a81b7f4595457f0a6e398f523f0b8c3303d3cb36f3f74134b293b84168daae0e",
-   "size": 1931
-  },
-  "neosplash.mpy": {
-   "sha256": "09db3560e5e2000e1e9dacec38215fe5174ce9ae569670dbd99b60775c4efe8e",
-   "size": 2804
+   "sha256": "2a262673ef0d1c239434c9597330833865d8f8846fd180d484ec5af01a35ab1d",
+   "size": 1983
   },
   "neostatus.mpy": {
    "sha256": "bdfabe5a7f6606a7535fde23574a738365ade68485e6b305efa9a6a6bbf3e5df",
@@ -49,8 +49,8 @@
    "size": 1484
   },
   "neotransitions.mpy": {
-   "sha256": "ec73e7c3f68aa01fe8938fd1f11f114fc97b8fbb6bd027ab95913615990c3316",
-   "size": 2092
+   "sha256": "c3de561c46f5a9fdd399bdb7ba132ddc327ab17635928d5f5ed4814d1820c3da",
+   "size": 2311
   },
   "neowifi_setup.mpy": {
    "sha256": "d80dc1a3d641286186a03fc167f6b35031b99cf4a61d522c8b573db73e14fbca",
@@ -65,6 +65,6 @@
    "size": 463
   }
  },
- "notes": "- New start-up animation \"black hole\": coloured dots orbit a white core on the letter grid.",
- "version": "0.7.0"
+ "notes": "- Black hole as five-minute-block transition",
+ "version": "0.8.0"
 }
