@@ -9,8 +9,8 @@
    "size": 3163
   },
   "neoclock.mpy": {
-   "sha256": "263e254607adb084fcbae57aa535c440dc362e33c3604e7a70622192e7e19512",
-   "size": 3976
+   "sha256": "2ec3b0d9064982cf39ad59ab6132c74a6dd304bdb194e1a41177d3e631c5863b",
+   "size": 4051
   },
   "neoconfig_portal.mpy": {
    "sha256": "b67546e2b4794eb4ad201f65e5cd143eaeaf2ddc62ceca09f882c1dcaec9de0c",
@@ -35,6 +35,10 @@
   "neosettings.mpy": {
    "sha256": "a81b7f4595457f0a6e398f523f0b8c3303d3cb36f3f74134b293b84168daae0e",
    "size": 1931
+  },
+  "neosplash.mpy": {
+   "sha256": "09db3560e5e2000e1e9dacec38215fe5174ce9ae569670dbd99b60775c4efe8e",
+   "size": 2804
   },
   "neostatus.mpy": {
    "sha256": "bdfabe5a7f6606a7535fde23574a738365ade68485e6b305efa9a6a6bbf3e5df",
@@ -61,6 +65,6 @@
    "size": 463
   }
  },
- "notes": "- splash screen adjustment",
- "version": "0.6.0"
+ "notes": "- New start-up animation \"black hole\": coloured dots orbit a white core on the letter grid.",
+ "version": "0.7.0"
 }
