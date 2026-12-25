@@ -9,8 +9,8 @@
    "size": 3163
   },
   "neoblackhole.mpy": {
-   "sha256": "660584c68645593005c9a8ae76347388951bf9e434473f99abe40eabd574da8b",
-   "size": 4202
+   "sha256": "aaea401a80df0a264688f109bf4f7006896ddd4178d5bb1315a77e2f3d219ceb",
+   "size": 3838
   },
   "neoclock.mpy": {
    "sha256": "3781afd8ce7286f9e274c6ab729720d9866e316d314991f9b04aee95a7bcf7e6",
@@ -65,6 +65,6 @@
    "size": 463
   }
  },
- "notes": "- Black hole as five-minute-block transition",
- "version": "0.8.0"
+ "notes": "- \"black hole transition\": white core removed",
+ "version": "0.9.0"
 }
